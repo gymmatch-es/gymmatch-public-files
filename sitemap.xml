@@ -1,10 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://gymmatch.es/</loc>
-    <lastmod>2025-08-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <!-- Aggiungi altre pagine qui se necessario -->
+  <!-- Core pages -->
+  <url><loc>https://gymmatch.es/</loc><lastmod>2025-08-10</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://gymmatch.es/auth</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://gymmatch.es/blog</loc><lastmod>2025-08-10</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://gymmatch.es/ayuda</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://gymmatch.es/feedback</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://gymmatch.es/contacto</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gymmatch.es/faq</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://gymmatch.es/privacy</loc><lastmod>2025-08-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://gymmatch.es/terminos</loc><lastmod>2025-08-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://gymmatch.es/cookies</loc><lastmod>2025-08-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://gymmatch.es/aviso-legal</loc><lastmod>2025-08-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+
+  <!-- Blog articles (estáticos) -->
+  <url><loc>https://gymmatch.es/blog/mejores-gimnasios-madrid-2024</loc><lastmod>2024-01-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gymmatch.es/blog/precios-gimnasios-barcelona</loc><lastmod>2024-01-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-24-horas-valencia</loc><lastmod>2024-01-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-24-horas-sevilla</loc><lastmod>2024-01-08</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-low-cost-vs-premium</loc><lastmod>2024-01-05</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://gymmatch.es/blog/rutina-gimnasio-principiantes</loc><lastmod>2024-01-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gymmatch.es/blog/nutricion-pre-post-entreno</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-piscina-madrid</loc><lastmod>2023-12-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gymmatch.es/blog/ofertas-enero-gimnasios</loc><lastmod>2023-12-25</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://gymmatch.es/blog/clases-dirigidas-que-elegir</loc><lastmod>2023-12-22</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://gymmatch.es/blog/equipamiento-gimnasio-casa</loc><lastmod>2023-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gymmatch.es/blog/mitos-ejercicio-fisico</loc><lastmod>2023-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- Blog articles (desde homepage dinámicos más comunes) -->
+  <url><loc>https://gymmatch.es/blog/mejores-gimnasios-24-horas-madrid</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gymmatch.es/blog/precios-gimnasios-madrid-2025</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gymmatch.es/blog/precios-gimnasios-barcelona-2025</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-baratos-valencia-2025</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-piscina-climatizada-espana</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-sauna-spa-espana</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://gymmatch.es/blog/crossfit-boxes-espana-2025</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gymmatch.es/blog/mcfit-vs-basicfit-vs-snap-fitness</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasio-vs-crossfit-vs-pilates-2025</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-premium-vs-lowcost</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-solo-mujeres-espana-2025</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-24-horas-espana</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://gymmatch.es/blog/gimnasios-guarderia-espana</loc><lastmod>2025-08-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>
